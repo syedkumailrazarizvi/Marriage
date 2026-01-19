@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wedding Invitation — SYED KUMAIL & SYEDA NOOR</title>
+  <meta name="description" content="Wedding invitation for SYED KUMAIL RAZA RIZVI & SYEDA NOOR UL SABA NAQVI — 16 February 2026 — The Meadows Banquet, Karachi" />
+  <meta name="theme-color" content="#0f3a2d" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      /* ===== Shia-themed palette: emerald + black + gold ===== */
+      --emerald:#0f3a2d;       /* deep emerald */
+      --emerald-2:#0a2a20;     /* darker emerald */
+      --ink:#0b0f12;           /* near-black */
+      --gold:#d9bd77;          /* gold accent */
+      --ivory:#f8f5ee;         /* light text */
+      --muted:#e9e2d1;
+      --shadow: rgba(0,0,0,.32);
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      color:var(--ivory);
+      background:
+        radial-gradient(130vw 90vh at 70% -10%, var(--emerald) 0 40%, var(--emerald-2) 60%, var(--ink) 100%) fixed;
+      overflow-x:hidden;
+    }
+
+    /* Subtle Islamic geometric pattern + crescent accent */
+    body::before{
+      content:"";
+      position:fixed; inset:0; pointer-events:none;
+      background:
+        repeating-conic-gradient(from 45deg, rgba(255,255,255,.04) 0 15deg, transparent 15deg 30deg),
+        radial-gradient(1300px 800px at 15% 20%, rgba(255,255,255,.06), transparent 80%);
+      mix-blend-mode: overlay;
+    }
+    body::after{
+      content:"";
+      position:fixed; top:12%; right:8%; width:220px; height:220px; pointer-events:none;
+      background:
+        radial-gradient(closest-side, rgba(255,255,255,.25), transparent 72%),
+        radial-gradient(closest-side at 40% 50%, var(--ink) 0, var(--ink) 67%, transparent 68%);
+      border-radius:50%;
+      filter: blur(0.4px);
+      opacity:.25;
+    }
+
+    .container{max-width:920px; margin:0 auto; padding:22px}
+    .card{
+      position:relative;
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+      border:1px solid rgba(217,189,119,.4);
+      border-radius:18px;
+      box-shadow:0 12px 42px var(--shadow);
+      overflow:hidden;
+      backdrop-filter: blur(3px);
+    }
+    .card::before{
+      content:""; position:absolute; inset:12px; border-radius:12px;
+      border:1px solid rgba(217,189,119,.55); pointer-events:none;
+    }
+
+    header{text-align:center; padding:34px 20px 10px}
+    h1.bismillah{
+      font-family:"Playfair Display", serif;
+      font-size:clamp(20px,3.2vw,32px);
+      color:var(--gold);
+      margin:0 0 6px;
+    }
+    .intro{margin:0; color:var(--muted); font-size:clamp(12px,2.3vw,14px)}
+    .blessings{margin:12px auto 6px; color:#f1ead9; font-size:clamp(12px,2.4vw,15px)}
+    .inviter{margin:8px auto 0; color:#f7f1e1; font-size:clamp(12px,2.4vw,15px)}
+
+    .names{text-align:center; padding:18px 14px 8px}
+    .line{height:1px; width:110px; margin:16px auto; background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    .groom,.bride{
+      font-family:"Playfair Display",serif; font-weight:700; color:#fff;
+      text-transform:uppercase; letter-spacing:1.2px; margin:6px 0;
+      font-size:clamp(20px,4.6vw,34px);
+    }
+    .with-word{
+      color:var(--gold);
+      margin:4px 0 0;
+      font-weight:700;
+      letter-spacing:3px;
+      text-transform:uppercase;
+      font-size:clamp(12px,2.6vw,16px);
+    }
+    /* ↓↓↓ Smaller than before to ensure it looks subordinate */
+    .bride-sub{
+      display:block;
+      margin-top:6px;
+      font-weight:400;
+      color:#f2ead8;
+      font-size:clamp(10px,1.6vw,12px); /* smaller than the previous 11–13px range */
+      line-height:1.2;
+    }
+
+    .subtitle{text-align:center; color:#efe8d6; margin:6px 0 0; font-size:clamp(12px,2.4vw,15px)}
+
+    .verse{
+      max-width:760px; margin:22px auto 12px; padding:0 16px;
+      text-align:center; color:#fffaf0; line-height:1.6; font-style:italic;
+    }
+    .verse .ref{display:block; margin-top:6px; color:var(--gold); font-style:normal}
+
+    .details{
+      display:grid; gap:12px; grid-template-columns:1fr;
+      padding:14px 16px 6px; max-width:780px; margin:0 auto;
+    }
+    .detail{
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(217,189,119,.35);
+      border-radius:12px; padding:12px 14px;
+      display:flex; gap:10px; align-items:flex-start; box-shadow:0 6px 18px rgba(0,0,0,.18);
+    }
+    .detail b{color:var(--gold); display:block; margin-bottom:3px}
+    .detail span{color:#fff7ea}
+
+    .actions{text-align:center; padding:16px 16px 28px}
+    .divider{height:1px; width:200px; margin:18px auto 12px; background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    .dua{max-width:760px; margin:0 auto; color:#f7efe0}
+    .dua .marhumeen{display:block; margin-top:8px; color:#ffecc7; font-style:italic}
+
+    .countdown{margin:16px auto 14px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+    .cd{min-width:80px; background:rgba(255,255,255,.05); border:1px solid rgba(217,189,119,.35); border-radius:10px; padding:8px 10px; text-align:center}
+    .cd .num{font-weight:700; font-size:20px; color:#fff}
+    .cd .lab{font-size:12px; color:#ffe6b9}
+
+    .btns{display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:8px}
+    a.btn, button.btn{
+      appearance:none; border:none; cursor:pointer; text-decoration:none;
+      color:#121212; background:linear-gradient(180deg,#f2d9a0,#d4b36a);
+      border:1px solid #caa964; padding:12px 16px; border-radius:10px; font-weight:700;
+      box-shadow:0 8px 18px rgba(0,0,0,.25);
+    }
+    a.btn:hover, button.btn:hover{filter:brightness(1.03)}
+    a.btn:active, button.btn:active{transform:translateY(1px)}
+
+    footer{text-align:center; padding:16px 12px 26px; color:#f1ead9; font-size:13px}
+    .tag{color:var(--gold); font-weight:700}
+
+    @media (min-width:700px){ .details{grid-template-columns:1fr 1fr} }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" role="article" aria-label="Wedding Invitation">
+
+      <header>
+        <h1 class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</h1>
+        <p class="intro">In the name of Allah, the Most Beneficent, the Most Merciful</p>
+        <p class="blessings">With the blessings of Muhammad ﷺ and the Holy Ahlulbayt (ع)</p>
+        <p class="inviter"><strong>Mr &amp; Mrs Syed Jaffar Raza Rizvi</strong> would like to invite you to the marriage of their beloved son.</p>
+      </header>
+
+      <section class="names" aria-label="Couple Names">
+        <div class="line" aria-hidden="true"></div>
+        <h2 class="groom">SYED KUMAIL RAZA RIZVI</h2>
+        <div class="with-word">with</div>
+        <h2 class="bride">
+          SYEDA NOOR UL SABA NAQVI
+          <span class="bride-sub">Daughter of Syed Shabbir Hussain Shah (Late)</span>
+        </h2>
+        <div class="line" aria-hidden="true"></div>
+      </section>
+
+      <!-- ✅ Verse for marriage: Qur'an 78:8 -->
+      <section class="verse" aria-label="Quran Verse">
+        <p>
+          “And We created you in pairs.”
+          <span class="ref">— Qur’an 78:8</span>
+        </p>
+      </section>
+
+      <section class="details" aria-label="Event Details">
+        <div class="detail">
+          <div>
+            <b>Wedding Date</b>
+            <span>Monday, <strong>16th February 2026</strong></span>
+          </div>
+        </div>
+        <div class="detail">
+          <div>
+            <b>Venue</b>
+            <span>
+              The Meadows Banquet<br>
+              Johar Hill Rd, Block 14 Gulistan‑e‑Johor,<br>
+              Karachi, Pakistan
+            </span>
+          </div>
+        </div>
+        <div class="detail">
+          <div>
+            <b>Schedule</b>
+            <span>
+              Gathering at <strong>7:00 PM</strong><br>
+              Dinner at <strong>8:30 PM</strong>
+            </span>
+          </div>
+        </div>
+        <div class="detail">
+          <div>
+            <b>Note</b>
+            <span>📵 Mobile phone photographs not allowed.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="actions" aria-label="Actions">
+        <div class="divider" aria-hidden="true"></div>
+        <p class="dua">
+          We respectfully request your prayers on this blessed occasion — <em>Iltemas‑e‑Dua</em>.
+          <span class="marhumeen">Please recite Surah Fatiha for our <em>marhumeen</em>.</span>
+        </p>
+
+        <!-- Countdown to 16 Feb 2026, 8:00 PM PKT -->
+        <div id="countdown" class="countdown" aria-label="Countdown to wedding">
+          <div class="cd"><div class="num" id="d">--</div><div class="lab">Days</div></div>
+          <div class="cd"><div class="num" id="h">--</div><div class="lab">Hours</div></div>
+          <div class="cd"><div class="num" id="m">--</div><div class="lab">Min</div></div>
+          <div class="cd"><div class="num" id="s">--</div><div class="lab">Sec</div></div>
+        </div>
+
+        <!-- INTERACTIVE BUTTONS -->
+        <div class="btns" role="group" aria-label="Interactive Buttons">
+          <!-- 📍 Location (Google Maps) -->
+          <a class="btn" target="_blank" rel="noopener" href="https://share.google/SYefXliEi4dXN0nbc">📍 Open Location</a>
+
+          <!-- ✔️ RSVP (single button; opens WhatsApp with both contacts listed) -->
+          <a id="rsvpBtn" class="btn" target="_blank" rel="noopener">✔️ RSVP Now</a>
+
+          <!-- 🗓️ Add to Google Calendar -->
+          <a id="addGoogleCal" class="btn" target="_blank" rel="noopener">🗓️ Add to Google Calendar</a>
+
+          <!-- 🗓️ Download .ICS (Outlook/Apple) -->
+          <button id="downloadICS" class="btn" type="button">🗓️ Download .ICS</button>
+
+          <!-- 📋 Copy Venue to clipboard -->
+          <button id="copyVenue" class="btn" type="button">📋 Copy Venue</button>
+
+          <!-- 💬 Share on WhatsApp (pre-filled) -->
+          <a id="waShare" class="btn" target="_blank" rel="noopener">💬 Share on WhatsApp</a>
+        </div>
+      </section>
+
+      <footer>
+        <div class="divider" aria-hidden="true"></div>
+        <p>We Look Forward to Welcome you <span class="tag"></span>.</p>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    /* ========== Countdown (16 Feb 2026, 20:00 PKT / UTC+5) ========== */
+    const target = new Date('2026-02-16T20:00:00+05:00').getTime();
+    function tick(){
+      const now = Date.now();
+      let diff = Math.max(0, target - now);
+      const d = Math.floor(diff / (1000*60*60*24)); diff -= d*(1000*60*60*24);
+      const h = Math.floor(diff / (1000*60*60));    diff -= h*(1000*60*60);
+      const m = Math.floor(diff / (1000*60));       diff -= m*(1000*60);
+      const s = Math.floor(diff / 1000);
+      document.getElementById('d').textContent = String(d).padStart(2,'0');
+      document.getElementById('h').textContent = String(h).padStart(2,'0');
+      document.getElementById('m').textContent = String(m).padStart(2,'0');
+      document.getElementById('s').textContent = String(s).padStart(2,'0');
+    }
+    tick(); setInterval(tick, 1000);
+
+    /* ========== Shared strings (with "with") ========== */
+    const names = "SYED KUMAIL RAZA RIZVI with SYEDA NOOR UL SABA NAQVI";
+    const title = "Wedding: " + names;
+    const dateText = "16th February 2026";
+    const venueText = "The Meadows Banquet, Johar Hill Rd, Block 14 Gulistan‑e‑Johor, Karachi, Pakistan";
+    const mapLink = "https://www.google.com/maps/search/?api=1&query=The%20Meadows%20Banquet%20Johar%20Hill%20Rd%20Block%2014%20Gulistan-e-Johor%20Karachi%20Pakistan";
+
+    // Your requested RSVP contacts (kept the layout the same; used in details, ICS, share, and button)
+    const rsvpContacts = `RSVP Contacts:
+1- SYED JAFFAR RAZA RIZVI +923340008988
+2- SYED AMMAR SHAH +923168501561`;
+
+    // 20:00 PKT (UTC+5) => 15:00 UTC; end 23:00 PKT => 18:00 UTC
+    const startUTC = "20260216T150000Z";
+    const endUTC   = "20260216T180000Z";
+
+    const details =
+`With the blessings of the Holy Ahlulbayt (ع)
+Mr & Mrs Syed Jaffar Raza Rizvi invite you to the marriage of their beloved son.
+
+Schedule:
+• Gathering at 7:00 PM
+• Dinner at 8:30 PM
+
+Qur'an 78:8 — "And We created you in pairs."
+
+Please recite Surah Fatiha for our marhumeen.
+
+${rsvpContacts}
+
+Location: ${mapLink}`;
+
+    /* ========== Google Calendar link ========== */
+    (function(){
+      const el = document.getElementById('addGoogleCal');
+      const url = new URL("https://calendar.google.com/calendar/render");
+      url.searchParams.set("action","TEMPLATE");
+      url.searchParams.set("text", title);
+      url.searchParams.set("dates", `${startUTC}/${endUTC}`);
+      url.searchParams.set("details", details);
+      url.searchParams.set("location", venueText);
+      el.href = url.toString();
+    })();
+
+    /* ========== .ICS download (Outlook/Apple) ========== */
+    document.getElementById('downloadICS').addEventListener('click', () => {
+      const ics =
+`BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:${Date.now()}@wedding
+DTSTAMP:${startUTC}
+DTSTART:${startUTC}
+DTEND:${endUTC}
+SUMMARY:${title}
+DESCRIPTION:${details.replace(/\\n/g,'\\\\n')}
+LOCATION:${venueText}
+END:VEVENT
+END:VCALENDAR`;
+      const blob = new Blob([ics], {type: 'text/calendar;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'wedding-invite.ics';
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    /* ========== Copy venue ========== */
+    document.getElementById('copyVenue').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(venueText);
+        alert("Venue copied to clipboard!");
+      } catch(e){
+        prompt("Copy the venue address:", venueText);
+      }
+    });
+
+    /* ========== RSVP Now button (WhatsApp prefilled with both contacts) ========== */
+    (function(){
+      const rsvpMsg = `Assalam-o-Alaikum,%0A%0AI would like to RSVP for the wedding.%0A%0A${encodeURIComponent(rsvpContacts).replace(/%0A/g,'\\n')}`;
+      const rsvpHref = 'https://wa.me/?text=' + rsvpMsg;
+      document.getElementById('rsvpBtn').href = rsvpHref;
+    })();
+
+    /* ========== WhatsApp Share (pre-filled) ========== */
+    (function(){
+      const msg = `بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ
+With the blessings of the Holy Ahlulbayt (ع)
+
+Mr & Mrs Syed Jaffar Raza Rizvi would like to invite you to the marriage of their beloved son.
+
+Wedding Invitation:
+${names}
+
+Date: ${dateText}
+Venue: ${venueText}
+
+Schedule:
+• Gathering at 7:00 PM
+• Dinner at 8:30 PM
+
+Qur'an 78:8 — "And We created you in pairs."
+
+Please recite Surah Fatiha for our marhumeen.
+
+${rsvpContacts}
+
+Location: ${mapLink}`;
+      const el = document.getElementById('waShare');
+      const isMobile = /Android|iPhone|iPad|iPod|IEMobile|Opera Mini/i.test(navigator.userAgent);
+      el.href = (isMobile ? 'https://wa.me/?text=' : 'https://web.whatsapp.com/send?text=') + encodeURIComponent(msg);
+    })();
+  </script>
+</body>
+</html>
+``
